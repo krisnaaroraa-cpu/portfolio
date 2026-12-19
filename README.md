@@ -1,6 +1,6 @@
-# raaghav-arora.surge.sh — portfolio source
+# Portfolio source — krisnaaroraa-cpu.github.io
 
-Source for [my portfolio site](https://raaghav-arora.surge.sh): video editing, motion graphics and Blender 3D.
+Source for [my portfolio site](https://krisnaaroraa-cpu.github.io/): video editing, motion graphics and Blender 3D.
 
 ## What this is
 
